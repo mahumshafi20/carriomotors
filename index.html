@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carrio Motors premium automobile dealership">
+  <title>Carrio Motors | Luxury Automotive Experience</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100">
+  <header id="home" class="hero-section">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" disablepictureinpicture poster="assets/images/hero/hero-car-1.jpg">
+      <source src="assets/videos/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <nav id="mainNav" class="navbar navbar-expand-xl navbar-dark fixed-top" aria-label="Main navigation">
+      <div class="container-fluid px-lg-5">
+        <a class="navbar-brand d-flex align-items-center" href="#home" aria-label="Carrio Motors home">
+          <img src="assets/images/logo.png" alt="Carrio Motors logo">
+          <span class="brand-copy ms-2"><strong>CARRIO</strong><small>MOTORS</small></span>
+        </a>
+        <div class="visitor-counter ms-xl-3" title="Browser-based local visitor counter"><i class="bi bi-eye"></i><span id="visitorCount">1</span></div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav ms-auto align-items-xl-center">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cars">Our Cars</a></li>
+            <li class="nav-item"><a class="nav-link" href="#brands">Brands</a></li>
+            <li class="nav-item"><a class="nav-link" href="#performance">Performance</a></li>
+            <li class="nav-item"><a class="nav-link" href="#warranty">Warranty</a></li>
+            <li class="nav-item"><a class="nav-link" href="#finance">Finance</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sitemap">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="hero-content container">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-8">
+          <p class="hero-eyebrow reveal">CARRIO MOTORS <span></span> EST. 2026</p>
+          <h1 class="hero-title reveal">DISCOVER YOUR<br><em>NEXT DRIVE</em></h1>
+          <p class="hero-subtitle reveal">Experience Luxury, Performance and Innovation with Carrio Motors.</p>
+          <div class="hero-actions reveal">
+            <a href="#cars" class="btn btn-gold">Explore Our Cars <i class="bi bi-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-outline-light">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats container">
+      <div class="hero-stat"><strong>96</strong><span>Premium Models</span></div>
+      <div class="hero-stat"><strong>8</strong><span>Global Brands</span></div>
+      <div class="hero-stat"><strong>24/7</strong><span>Customer Support</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="brands" class="section-padding brands-section">
+      <div class="container">
+        <div class="section-heading text-center reveal"><span>Our Marque Portfolio</span><h2>Explore Our <em>Brands</em></h2></div>
+        <div id="brandFilters" class="filter-bar reveal" aria-label="Brand filters">
+          <button class="filter-btn active" data-brand="All">All Cars</button>
+          <button class="filter-btn" data-brand="BMW">BMW</button><button class="filter-btn" data-brand="Audi">Audi</button>
+          <button class="filter-btn" data-brand="Hyundai">Hyundai</button><button class="filter-btn" data-brand="Jeep">Jeep</button>
+          <button class="filter-btn" data-brand="Suzuki">Suzuki</button><button class="filter-btn" data-brand="Kia">Kia</button>
+          <button class="filter-btn" data-brand="MG">Morris Garages</button><button class="filter-btn" data-brand="Toyota">Toyota</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="cars" class="section-padding car-catalog">
+      <div class="container">
+        <div class="catalog-toolbar reveal">
+          <div><span class="section-kicker">Curated Collection</span><h2>Find Your Perfect <em>Drive</em></h2></div>
+          <div class="search-wrap"><i class="bi bi-search"></i><input id="carSearch" type="search" placeholder="Search model or brand" aria-label="Search cars"></div>
+        </div>
+        <div id="loadingIndicator" class="loading-indicator"><div class="spinner-border text-warning" role="status"></div><p>Loading premium inventory...</p></div>
+        <div id="carError" class="alert alert-danger d-none" role="alert"></div>
+        <div id="carGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <section id="performance" class="section-padding performance-section">
+      <div class="container">
+        <div class="section-heading text-center reveal"><span>Built for Every Road</span><h2>Performance <em>Categories</em></h2></div>
+        <div id="performanceFilters" class="filter-bar reveal">
+          <button class="filter-btn active" data-category="All">All Categories</button>
+          <button class="filter-btn" data-category="Sports Cars">Sports Cars</button><button class="filter-btn" data-category="Luxury Cars">Luxury Cars</button>
+          <button class="filter-btn" data-category="SUVs">SUVs</button><button class="filter-btn" data-category="Sedans">Sedans</button>
+          <button class="filter-btn" data-category="Hatchbacks">Hatchbacks</button><button class="filter-btn" data-category="Electric Vehicles">Electric Vehicles</button>
+          <button class="filter-btn" data-category="Hybrid Vehicles">Hybrid Vehicles</button><button class="filter-btn" data-category="Family Cars">Family Cars</button>
+        </div>
+        <div id="performanceGrid" class="row g-4 mt-2"></div>
+      </div>
+    </section>
+
+    <section id="warranty" class="section-padding warranty-section">
+      <div class="container"><div class="section-heading text-center reveal"><span>Confidence Included</span><h2>Warranty <em>Protection</em></h2><p class="sample-note">Sample dealership schemes — subject to manufacturer verification.</p></div><div id="warrantyGrid" class="row g-4"></div></div>
+    </section>
+
+    <section id="finance" class="section-padding finance-section">
+      <div class="container">
+        <div class="section-heading text-center reveal"><span>Drive Now, Pay Smart</span><h2>Flexible <em>Finance</em></h2></div>
+        <div class="row g-4">
+          <div class="col-lg-7"><div id="financeGrid" class="row g-3"></div></div>
+          <div class="col-lg-5"><div class="emi-card reveal"><h3><i class="bi bi-calculator"></i> EMI Calculator</h3>
+            <div class="mb-3"><label class="form-label" for="carPrice">Car Price (₹)</label><input id="carPrice" class="form-control" type="number" value="3500000" min="0"></div>
+            <div class="mb-3"><label class="form-label" for="downPayment">Down Payment (₹)</label><input id="downPayment" class="form-control" type="number" value="700000" min="0"></div>
+            <div class="mb-3"><label class="form-label" for="interestRate">Interest Rate (% / year)</label><input id="interestRate" class="form-control" type="number" value="8.5" min="0" step="0.1"></div>
+            <div class="mb-4"><label class="form-label" for="loanMonths">Loan Duration (months)</label><input id="loanMonths" class="form-control" type="number" value="60" min="1"></div>
+            <div class="emi-results"><div><span>Loan Amount</span><strong id="loanAmount">₹0</strong></div><div class="featured"><span>Monthly Installment</span><strong id="monthlyEmi">₹0</strong></div><div><span>Total Interest</span><strong id="totalInterest">₹0</strong></div><div><span>Total Payment</span><strong id="totalPayment">₹0</strong></div></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section-padding gallery-section">
+      <div class="container"><div class="section-heading text-center reveal"><span>Life in Motion</span><h2>Visual <em>Gallery</em></h2></div><div id="galleryGrid" class="gallery-grid reveal"></div></div>
+    </section>
+
+    <section id="about" class="section-padding about-section">
+      <div class="container">
+        <div class="row align-items-center g-5"><div class="col-lg-6 reveal"><div class="about-image"><img src="assets/images/gallery/showroom.jpg" alt="Carrio Motors showroom"><div class="experience-badge"><strong>20+</strong><span>Years of Excellence</span></div></div></div>
+        <div class="col-lg-6 reveal"><span class="section-kicker">About Carrio Motors</span><h2>Driven by <em>Excellence</em></h2><p>Carrio Motors is one of the fastest-growing automobile dealerships, committed to delivering excellent customer satisfaction.</p><p>Our employees provide services with discipline, focus and speed by following company-standard operating procedures.</p>
+          <div class="values-grid"><div><i class="bi bi-bullseye"></i><h4>Our Mission</h4><p>Make premium mobility accessible and memorable.</p></div><div><i class="bi bi-eye"></i><h4>Our Vision</h4><p>Lead with innovation, trust and exceptional service.</p></div><div><i class="bi bi-gem"></i><h4>Our Values</h4><p>Integrity, precision and customer-first thinking.</p></div></div>
+        </div></div>
+        <div class="stats-row reveal"><div><strong class="counter" data-target="8000">0</strong><span>Sq. Ft. Showrooms</span></div><div><strong class="counter" data-target="8">0</strong><span>Brand Partnerships</span></div><div><strong class="counter" data-target="96">0</strong><span>Models Available</span></div><div><strong class="counter" data-target="24">0</strong><span>Service Support</span></div></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-padding contact-section">
+      <div class="container"><div class="section-heading text-center reveal"><span>Start a Conversation</span><h2>Contact <em>Us</em></h2></div>
+        <div class="row g-5"><div class="col-lg-5 reveal"><div class="contact-info"><h3>Visit Carrio Motors</h3><div class="contact-item"><i class="bi bi-geo-alt"></i><div><span>Office Address</span><p>12 Prestige Avenue, Mumbai, Maharashtra 400001</p></div></div><div class="contact-item"><i class="bi bi-envelope"></i><div><span>Email</span><p>hello@carriomotors.com</p></div></div><div class="contact-item"><i class="bi bi-telephone"></i><div><span>Phone</span><p>+91 98765 43210</p></div></div><div class="contact-item"><i class="bi bi-clock"></i><div><span>Business Hours</span><p>Mon–Sat: 9:00 AM–8:00 PM</p></div></div><div class="social-links"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div></div></div>
+          <div class="col-lg-7 reveal"><form id="contactForm" novalidate><div class="row g-3"><div class="col-md-6"><label class="form-label" for="fullName">Full Name</label><input id="fullName" name="name" class="form-control" required></div><div class="col-md-6"><label class="form-label" for="email">Email Address</label><input id="email" name="email" type="email" class="form-control" required></div><div class="col-md-6"><label class="form-label" for="phone">Phone Number</label><input id="phone" name="phone" type="tel" class="form-control" required></div><div class="col-md-6"><label class="form-label" for="subject">Subject</label><input id="subject" name="subject" class="form-control" required></div><div class="col-12"><label class="form-label" for="message">Message</label><textarea id="message" name="message" class="form-control" rows="5" required></textarea></div><div class="col-12"><button type="submit" class="btn btn-gold">Send Enquiry <i class="bi bi-send"></i></button><div id="formStatus" class="mt-3"></div><small class="demo-note">Demo submission only. Actual message delivery requires a backend or connected form service.</small></div></div></form></div></div>
+        <div class="map-frame mt-5 reveal"><iframe title="Carrio Motors map location" src="https://www.openstreetmap.org/export/embed.html?bbox=72.85%2C18.95%2C72.93%2C19.02&amp;layer=mapnik&amp;marker=18.98%2C72.89"></iframe></div>
+      </div>
+    </section>
+
+    <section id="sitemap" class="section-padding sitemap-section"><div class="container"><div class="row align-items-center"><div class="col-lg-4 reveal"><span class="section-kicker">Navigate</span><h2>Website <em>Sitemap</em></h2></div><div class="col-lg-8"><div class="sitemap-links reveal"><a href="#home">Home</a><a href="#cars">Our Cars</a><a href="#brands">Brands</a><a href="#performance">Performance</a><a href="#warranty">Warranty</a><a href="#finance">Finance</a><a href="#gallery">Gallery</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></div></div></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="row g-5"><div class="col-lg-4"><a class="footer-brand" href="#home"><img src="assets/images/logo.png" alt="Carrio Motors" onerror="this.src='assets/images/placeholder.jpg'"><div><strong>CARRIO</strong><span>MOTORS</span></div></a><p>Premium vehicles, transparent guidance and exceptional ownership experiences across every journey.</p><div class="social-links"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></div></div><div class="col-6 col-lg-2"><h4>Quick Links</h4><ul><li><a href="#cars">Our Cars</a></li><li><a href="#warranty">Warranty</a></li><li><a href="#finance">Finance</a></li><li><a href="#gallery">Gallery</a></li></ul></div><div class="col-6 col-lg-3"><h4>Our Brands</h4><ul><li><a href="#cars" data-footer-brand="BMW">BMW</a></li><li><a href="#cars" data-footer-brand="Audi">Audi</a></li><li><a href="#cars" data-footer-brand="MG">Morris Garages</a></li><li><a href="#cars" data-footer-brand="Toyota">Toyota</a></li></ul></div><div class="col-lg-3"><h4>Contact</h4><ul class="footer-contact"><li><i class="bi bi-geo-alt"></i> Mumbai, Maharashtra</li><li><i class="bi bi-envelope"></i> hello@carriomotors.com</li><li><i class="bi bi-telephone"></i> +91 98765 43210</li></ul></div></div><div class="footer-bottom"><p>© <span id="copyrightYear"></span> Carrio Motors. All Rights Reserved.</p><p>Visitor counter: browser-based demonstration only.</p></div></div></footer>
+
+  <div class="ticker"><div class="ticker-track"><i class="bi bi-calendar3"></i><span id="tickerDate"></span><i class="bi bi-clock"></i><span id="tickerTime"></span><i class="bi bi-geo-alt"></i><span id="tickerLocation">Requesting location permission...</span></div></div>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-chevron-up"></i></button>
+
+  <div class="modal fade" id="carModal" tabindex="-1" aria-labelledby="carModalLabel" aria-hidden="true"><div class="modal-dialog modal-xl modal-dialog-centered"><div class="modal-content"><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button><div id="carModalBody"></div></div></div></div>
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content gallery-modal"><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button><img id="galleryModalImage" src="assets/images/placeholder.jpg" alt="Gallery preview"></div></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
