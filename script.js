@@ -18,6 +18,20 @@ $(function () {
     });
   }
 
+  function carImageStyle(car) {
+    return car.imageFit === 'contain' ? 'object-fit:contain;background:#101214;' : '';
+  }
+
+  function imageCredit(car) {
+    if (!car.imageCredit || !car.imageSource) return '';
+    return `<a class="image-credit" href="${car.imageSource}" target="_blank" rel="noopener noreferrer" style="display:block;color:#a8aaad;font-size:.68rem;line-height:1.35;margin-top:5px;text-decoration:none">${car.imageCredit}</a>`;
+  }
+
+  function imageReviewNote(car) {
+    if (car.imageVerified === true) return '';
+    return '<small class="image-review-note" role="note" style="display:block;color:#e8cf9a;font-size:.68rem;line-height:1.35;margin-top:5px">Model-matched photo is pending verification.</small>';
+  }
+
   $.ajax({
     url: 'cars.json',
     dataType: 'json',
@@ -27,7 +41,7 @@ $(function () {
     $('#loadingIndicator').addClass('d-none');
     renderCars();
     renderPerformance();
-    renderFinance();
+    renderGallery();
   }).fail(function (xhr, status) {
     $('#loadingIndicator').addClass('d-none');
     const message = status === 'timeout'
@@ -35,6 +49,18 @@ $(function () {
       : 'Unable to load cars.json. Run the project through VS Code Live Server.';
     $('#carError').removeClass('d-none').text(message);
   });
+
+  $.ajax({ url: 'warranty.json', dataType: 'json', timeout: 10000 })
+    .done(renderWarranty)
+    .fail(function () {
+      $('#warrantyGrid').html('<div class="col-12"><div class="alert alert-danger" role="alert">Unable to load warranty.json. Run the project through VS Code Live Server.</div></div>');
+    });
+
+  $.ajax({ url: 'finance.json', dataType: 'json', timeout: 10000 })
+    .done(renderFinance)
+    .fail(function () {
+      $('#financeGrid').html('<div class="col-12"><div class="alert alert-danger" role="alert">Unable to load finance.json. Run the project through VS Code Live Server.</div></div>');
+    });
 
   function filteredCars() {
     const query = ($('#carSearch').val() || '').trim().toLowerCase();
@@ -57,13 +83,15 @@ $(function () {
         <div class="col-sm-6 col-lg-4 col-xl-3">
           <article class="car-card reveal">
             <div class="car-image" role="button" tabindex="0" data-car-id="${car.id}">
-              <img src="${car.image}" alt="${car.brand} ${car.model}">
+              <img src="${car.image}" alt="${car.brand} ${car.model}" style="${carImageStyle(car)}">
               <span class="car-badge">${car.category}</span>
             </div>
             <div class="car-body">
               <span class="car-brand">${car.brand}</span>
               <h3>${car.model}</h3>
               <span class="car-year">${car.year} Model</span>
+              ${imageReviewNote(car)}
+              ${imageCredit(car)}
               <div class="car-price">${inr(car.price)}</div>
               <div class="car-specs">
                 <span><i class="bi bi-speedometer2"></i>${car.engine}</span>
@@ -104,8 +132,8 @@ $(function () {
       grid.append(`
         <div class="col-sm-6 col-lg-3">
           <article class="car-card reveal">
-            <div class="car-image" data-car-id="${car.id}" role="button" tabindex="0"><img src="${car.image}" alt="${car.brand} ${car.model}"><span class="car-badge">${car.category}</span></div>
-            <div class="car-body"><span class="car-brand">${car.brand}</span><h3>${car.model}</h3><div class="car-price">${inr(car.price)}</div><button class="btn btn-gold w-100 view-details" data-car-id="${car.id}">View Details</button></div>
+            <div class="car-image" data-car-id="${car.id}" role="button" tabindex="0"><img src="${car.image}" alt="${car.brand} ${car.model}" style="${carImageStyle(car)}"><span class="car-badge">${car.category}</span></div>
+            <div class="car-body"><span class="car-brand">${car.brand}</span><h3>${car.model}</h3>${imageReviewNote(car)}${imageCredit(car)}<div class="car-price">${inr(car.price)}</div><button class="btn btn-gold w-100 view-details" data-car-id="${car.id}">View Details</button></div>
           </article>
         </div>`);
     });
@@ -126,11 +154,13 @@ $(function () {
     if (!car) return;
     $('#carModalBody').html(`
       <div class="detail-grid">
-        <div class="detail-image"><img src="${car.image}" alt="${car.brand} ${car.model}"></div>
+        <div class="detail-image"><img src="${car.image}" alt="${car.brand} ${car.model}" style="${carImageStyle(car)}"></div>
         <div class="detail-copy">
           <span class="car-brand">${car.brand} · ${car.category}</span>
           <h2 id="carModalLabel">${car.model}</h2>
           <div class="detail-price">${inr(car.price)}</div>
+          ${imageReviewNote(car)}
+          ${imageCredit(car)}
           <div class="detail-specs">
             <div><span>Model Year</span><strong>${car.year}</strong></div><div><span>Engine</span><strong>${car.engine}</strong></div>
             <div><span>Horsepower</span><strong>${car.horsepower} hp</strong></div><div><span>Transmission</span><strong>${car.transmission}</strong></div>
@@ -151,27 +181,26 @@ $(function () {
     $('html, body').animate({ scrollTop: $('#contact').offset().top - 70 }, 600);
   });
 
-  const warrantySchemes = [
-    ['BMW','5 years / 100,000 km','Up to 5 years','Genuine parts 3 years','2 free services'],['Audi','5 years / unlimited','Up to 5 years','Parts 2 years','2 free services'],
-    ['Hyundai','3 years / unlimited','3 years','2 years','3 free services'],['Jeep','3 years / 100,000 km','3 years','2 years','2 free services'],
-    ['Suzuki','2 years / 40,000 km','2 years','2 years','2 free services'],['Kia','5 years / 100,000 km','5 years','5 years','3 free services'],
-    ['MG','3 years / unlimited','3 years','3 years','3 free services'],['Toyota','3 years / 100,000 km','3 years','2 years','3 free services']
-  ];
-  $('#warrantyGrid').html(warrantySchemes.map((w, i) => `
-    <div class="col-sm-6 col-lg-3"><article class="warranty-card reveal"><span class="car-brand">Brand Protection ${i + 1}</span><h3>${w[0]}</h3><div class="warranty-duration">${w[1]}</div><ul class="warranty-list"><li><span>Engine Warranty</span><strong>${w[2]}</strong></li><li><span>Parts Warranty</span><strong>${w[3]}</strong></li><li><span>Free Servicing</span><strong>${w[4]}</strong></li></ul><small>Terms and conditions apply. Sample dealership information subject to manufacturer verification.</small></article></div>`).join(''));
+  function renderWarranty(schemes) {
+    $('#warrantyGrid').html(schemes.map((scheme, i) => `
+      <div class="col-sm-6 col-lg-3"><article class="warranty-card reveal"><span class="car-brand">Brand Protection ${i + 1}</span><h3>${scheme.brand}</h3><div class="warranty-duration">${scheme.coverage}</div><ul class="warranty-list"><li><span>Engine Warranty</span><strong>${scheme.engine}</strong></li><li><span>Parts Warranty</span><strong>${scheme.parts}</strong></li><li><span>Free Servicing</span><strong>${scheme.services}</strong></li></ul><small>Terms and conditions apply. Sample dealership information subject to manufacturer verification.</small></article></div>`).join(''));
+    observeReveal();
+  }
 
-  function renderFinance() {
-    const popular = ['BMW X1','Audi Q3','Hyundai Creta','Jeep Compass','Suzuki Swift','Kia Seltos','MG Hector','Toyota Innova Hycross'];
-    const prices = [4800000,5200000,1800000,2600000,780000,1450000,1950000,3100000];
-    $('#financeGrid').html(popular.map((name, i) => {
-      const [brand, ...modelParts] = name.split(' '); const model = modelParts.join(' '); const price = prices[i];
-      return `<div class="col-md-6"><article class="finance-card reveal"><span class="model">${brand}</span><h4>${model}</h4><div class="finance-data"><div>Vehicle Price<strong>${inr(price)}</strong></div><div>Down Payment<strong>${inr(price * .2)}</strong></div><div>Interest Rate<strong>${i % 2 ? '8.75%' : '8.25%'}</strong></div><div>Duration<strong>60 months</strong></div></div><button class="btn btn-gold w-100 finance-apply" data-price="${price}">Apply Now</button></article></div>`;
+  function renderFinance(offers) {
+    $('#financeGrid').html(offers.map(offer => {
+      const downPayment = offer.price * offer.downPaymentRate;
+      return `<div class="col-md-6"><article class="finance-card reveal"><span class="model">${offer.brand}</span><h4>${offer.model}</h4><div class="finance-data"><div>Vehicle Price<strong>${inr(offer.price)}</strong></div><div>Down Payment<strong>${inr(downPayment)}</strong></div><div>Interest Rate<strong>${offer.interestRate}%</strong></div><div>Duration<strong>${offer.durationMonths} months</strong></div></div><button class="btn btn-gold w-100 finance-apply" data-price="${offer.price}" data-down-payment="${downPayment}" data-interest-rate="${offer.interestRate}" data-loan-months="${offer.durationMonths}">Apply Now</button></article></div>`;
     }).join(''));
     observeReveal();
   }
 
   $(document).on('click', '.finance-apply', function () {
-    $('#carPrice').val($(this).data('price')); calculateEMI();
+    $('#carPrice').val($(this).data('price'));
+    $('#downPayment').val($(this).data('down-payment'));
+    $('#interestRate').val($(this).data('interest-rate'));
+    $('#loanMonths').val($(this).data('loan-months'));
+    calculateEMI();
     $('html, body').animate({ scrollTop: $('#emiCardTop').length ? $('#emiCardTop').offset().top : $('.emi-card').offset().top - 70 }, 500);
   });
 
@@ -192,10 +221,17 @@ $(function () {
   $('#carPrice,#downPayment,#interestRate,#loanMonths').on('input', calculateEMI);
   calculateEMI();
 
-  const galleryNames = ['bmw','audi','hyundai','jeep','suzuki','kia','mg','toyota','luxury','sports','showroom','interior','exterior'];
-  $('#galleryGrid').html(galleryNames.map((name, i) => `<figure class="gallery-item" data-gallery-index="${i}"><img src="assets/images/gallery/${name}.jpg" alt="Carrio Motors ${name.replaceAll('-', ' ')} gallery"></figure>`).join(''));
-  bindImageFallbacks($('#galleryGrid'));
-  $(document).on('click', '.gallery-item', function () {
+  function renderGallery() {
+    const featuredCars = cars.filter(car => car.imageVerified === true).slice(0, 12);
+    $('#galleryGrid').html(featuredCars.map((car, i) => `
+      <figure class="gallery-item" data-gallery-index="${i}">
+        <img src="${car.image}" alt="${car.brand} ${car.model}">
+        <figcaption style="color:#e1e1e1;font-size:.75rem;padding:6px 2px">${car.brand} ${car.model}${imageCredit(car)}</figcaption>
+      </figure>`).join(''));
+    bindImageFallbacks($('#galleryGrid'));
+  }
+  $(document).on('click', '.gallery-item', function (event) {
+    if ($(event.target).closest('a.image-credit').length) return;
     $('#galleryModalImage').attr('src', $(this).find('img').attr('src')).attr('alt', $(this).find('img').attr('alt'));
     new bootstrap.Modal(document.getElementById('galleryModal')).show();
   });
@@ -211,11 +247,7 @@ $(function () {
       if (!value || !emailValid || !phoneValid) { $field.addClass('is-invalid'); valid = false; } else $field.removeClass('is-invalid');
     });
     if (!valid) { $('#formStatus').html('<span class="text-danger">Please complete all fields correctly.</span>'); return; }
-    const submitButton = $(form).find('button[type="submit"]').prop('disabled', true).html('<span class="spinner-border spinner-border-sm"></span> Sending');
-    $.ajax({ url: 'cars.json', method: 'GET', dataType: 'json' })
-      .done(function () { $('#formStatus').html('<span class="text-success"><i class="bi bi-check-circle"></i> Thank you! Your demo enquiry was submitted successfully.</span>'); form.reset(); })
-      .fail(function () { $('#formStatus').html('<span class="text-danger">The demo submission could not be completed. Please try again.</span>'); })
-      .always(function () { submitButton.prop('disabled', false).html('Send Enquiry <i class="bi bi-send"></i>'); });
+    $('#formStatus').html('<span class="text-info">This demo form is not connected to a message service. Your enquiry was not sent.</span>');
   });
   $('#contactForm input,#contactForm textarea').on('input', function () { $(this).removeClass('is-invalid'); });
 

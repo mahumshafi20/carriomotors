@@ -1,0 +1,66 @@
+[
+  {
+    "brand": "BMW",
+    "model": "X1",
+    "price": 4800000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.25,
+    "durationMonths": 60
+  },
+  {
+    "brand": "Audi",
+    "model": "Q3",
+    "price": 5200000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.75,
+    "durationMonths": 60
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "price": 1800000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.25,
+    "durationMonths": 60
+  },
+  {
+    "brand": "Jeep",
+    "model": "Compass",
+    "price": 2600000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.75,
+    "durationMonths": 60
+  },
+  {
+    "brand": "Suzuki",
+    "model": "Swift",
+    "price": 780000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.25,
+    "durationMonths": 60
+  },
+  {
+    "brand": "Kia",
+    "model": "Seltos",
+    "price": 1450000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.75,
+    "durationMonths": 60
+  },
+  {
+    "brand": "MG",
+    "model": "Hector",
+    "price": 1950000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.25,
+    "durationMonths": 60
+  },
+  {
+    "brand": "Toyota",
+    "model": "Innova Hycross",
+    "price": 3100000,
+    "downPaymentRate": 0.2,
+    "interestRate": 8.75,
+    "durationMonths": 60
+  }
+]

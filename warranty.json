@@ -1,0 +1,58 @@
+[
+  {
+    "brand": "BMW",
+    "coverage": "5 years / 100,000 km",
+    "engine": "Up to 5 years",
+    "parts": "Genuine parts 3 years",
+    "services": "2 free services"
+  },
+  {
+    "brand": "Audi",
+    "coverage": "5 years / unlimited",
+    "engine": "Up to 5 years",
+    "parts": "Parts 2 years",
+    "services": "2 free services"
+  },
+  {
+    "brand": "Hyundai",
+    "coverage": "3 years / unlimited",
+    "engine": "3 years",
+    "parts": "2 years",
+    "services": "3 free services"
+  },
+  {
+    "brand": "Jeep",
+    "coverage": "3 years / 100,000 km",
+    "engine": "3 years",
+    "parts": "2 years",
+    "services": "2 free services"
+  },
+  {
+    "brand": "Suzuki",
+    "coverage": "2 years / 40,000 km",
+    "engine": "2 years",
+    "parts": "2 years",
+    "services": "2 free services"
+  },
+  {
+    "brand": "Kia",
+    "coverage": "5 years / 100,000 km",
+    "engine": "5 years",
+    "parts": "5 years",
+    "services": "3 free services"
+  },
+  {
+    "brand": "MG",
+    "coverage": "3 years / unlimited",
+    "engine": "3 years",
+    "parts": "3 years",
+    "services": "3 free services"
+  },
+  {
+    "brand": "Toyota",
+    "coverage": "3 years / 100,000 km",
+    "engine": "3 years",
+    "parts": "2 years",
+    "services": "3 free services"
+  }
+]

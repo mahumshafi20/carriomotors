@@ -12,7 +12,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -29,7 +29,8 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "bmw-02",
@@ -44,7 +45,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/bmw-02.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -61,7 +62,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_5-Series_F07_GT_01_China_2012-06-16.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-03",
@@ -76,7 +81,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/bmw-03.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -93,7 +98,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_7_Series.jpg",
+    "imageCredit": "Photo by Calreyn88 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-04",
@@ -108,7 +117,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/bmw-04.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -125,7 +134,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X1_E84_4_China_2012-06-16.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-05",
@@ -140,7 +153,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=85&variant=5",
+    "image": "assets/images/verified-cars/bmw-05.jpg",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -157,7 +170,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive_20d_M_Sport,_Alpine_White_%E2%85%A2.jpg",
+    "imageCredit": "Photo by BMW USE ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-06",
@@ -172,7 +189,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/bmw-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -189,7 +206,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_X5_E70_M_China_2012-06-09.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-07",
@@ -204,7 +225,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=85&variant=7",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -221,7 +242,8 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "bmw-08",
@@ -236,7 +258,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?auto=format&fit=crop&w=1400&q=85&variant=8",
+    "image": "assets/images/verified-cars/bmw-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -253,7 +275,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M3_(21).jpg",
+    "imageCredit": "Photo by FotoSleuth ? CC BY 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-09",
@@ -268,7 +294,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=1400&q=85&variant=9",
+    "image": "assets/images/verified-cars/bmw-09.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -285,7 +311,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_M4_(27467917734).jpg",
+    "imageCredit": "Photo by Danny Galvez from Pinoso, España ? CC BY-SA 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-10",
@@ -300,7 +330,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/bmw-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -317,7 +347,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2022_BMW_I4_M50.jpg",
+    "imageCredit": "Photo by Calreyn88 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-11",
@@ -332,7 +366,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/bmw-11.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -349,7 +383,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_G60_i5_in_BMW_Museum.jpg",
+    "imageCredit": "Photo by Wikisympathisant ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "bmw-12",
@@ -364,7 +402,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/verified-cars/bmw-12.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -381,7 +419,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-01",
@@ -396,7 +438,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/audi-01.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -413,7 +455,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Audi_A3_S_Line_Nav_TFSU%3DI_S-A_(GF16_JBZ).jpg",
+    "imageCredit": "Photo by Carfanatic2019 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-02",
@@ -428,7 +474,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/audi-02.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -445,7 +491,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_A4L_B8_China_2012-04-29.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-03",
@@ -460,7 +510,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/audi-03.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -477,7 +527,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2004-2008_Audi_A6_(4F)_3.0_TDI_quattro_sedan_01.jpg",
+    "imageCredit": "Photo by OSX ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-04",
@@ -492,7 +546,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85&variant=4",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -509,12 +563,13 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "audi-05",
     "brand": "Audi",
-    "model": "Q3",
+    "model": "A3 Sportback",
     "year": 2025,
     "price": 7750000,
     "engine": "1.7 L",
@@ -524,7 +579,11 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1610768764270-790fbec18178?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/audi-05.jpg",
+    "imageFit": "contain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2016_Audi_A3_Sport_TDi_1.6_Front.jpg",
+    "imageCredit": "Photo by Vauxford (CC BY-SA 4.0)",
+    "imageVerified": true,
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -556,7 +615,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85&variant=6",
+    "image": "assets/images/verified-cars/audi-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -573,7 +632,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q5_8R_China_2012-05-06.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-07",
@@ -588,7 +651,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85&variant=7",
+    "image": "assets/images/verified-cars/audi-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -605,7 +668,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q7_4L_facelift_China_2012-05-01.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-08",
@@ -620,7 +687,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1400&q=85&variant=8",
+    "image": "assets/images/verified-cars/audi-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -637,7 +704,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_Q8_S-Line_front.jpeg",
+    "imageCredit": "Photo by Pittigrilli ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-09",
@@ -652,7 +723,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85&variant=9",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -669,7 +740,8 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "audi-10",
@@ -684,7 +756,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1610768764270-790fbec18178?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/audi-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -701,7 +773,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS3_8Y_Sedan_1X7A6003.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-11",
@@ -716,7 +792,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/audi-11.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -733,7 +809,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_RS5_5F_Sportback_Sanming_02_2022-07-01.jpg",
+    "imageCredit": "Photo by JamesYoung8167 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "audi-12",
@@ -748,7 +828,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/verified-cars/audi-12.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -765,7 +845,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Audi_S8_(15397611921).jpg",
+    "imageCredit": "Photo by FotoSleuth ? CC BY 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-01",
@@ -780,7 +864,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/hyundai-01.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -797,7 +881,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_i10_Premium_SE_Automatic_1.2_Front.jpg",
+    "imageCredit": "Photo by Makizox ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-02",
@@ -812,7 +900,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/hyundai-02.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -829,7 +917,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2017-09-01_(407)_Hyundai_i20_at_Bahnhof_B%C3%B6heimkirchen.jpg",
+    "imageCredit": "Photo by GT1976 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-03",
@@ -844,7 +936,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/hyundai-03.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -861,7 +953,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Verna_RC_sedan_China_2012-05-05.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-04",
@@ -876,7 +972,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/hyundai-04.png",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -893,7 +989,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "imageCredit": "Photo by Auto Zuto ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-05",
@@ -908,7 +1008,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/hyundai-05.jpg",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -925,7 +1025,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_2_in_Tomsk_01_(cropped).jpg",
+    "imageCredit": "Photo by Ilya Plekhanov ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-06",
@@ -940,7 +1044,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -957,7 +1061,8 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-07",
@@ -972,7 +1077,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85&variant=7",
+    "image": "assets/images/verified-cars/hyundai-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -989,7 +1094,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Exter.jpg",
+    "imageCredit": "Photo by Dibyam Das ? CC BY 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-08",
@@ -1004,7 +1113,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85&variant=8",
+    "image": "assets/images/verified-cars/hyundai-08.png",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -1021,7 +1130,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_2.0_Signature_(India)_front_view.png",
+    "imageCredit": "Photo by Hindi DriveSpark ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-09",
@@ -1036,7 +1149,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85&variant=9",
+    "image": "assets/images/verified-cars/hyundai-09.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -1053,7 +1166,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_blue.jpg",
+    "imageCredit": "Photo by Bull-Doser ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-10",
@@ -1068,7 +1185,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/hyundai-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -1085,7 +1202,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-11",
@@ -1100,7 +1221,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -1117,7 +1238,9 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageVerified": false,
+    "imageFit": "contain"
   },
   {
     "id": "hyundai-12",
@@ -1132,7 +1255,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/verified-cars/hyundai-12.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -1149,7 +1272,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona_Electric_IMG_3783.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-01",
@@ -1164,7 +1291,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/jeep-01.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -1181,7 +1308,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Compass_MK_facelift_Shishi_02_2022-03-03.jpg",
+    "imageCredit": "Photo by JamesYoung8167 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-02",
@@ -1196,7 +1327,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -1213,7 +1344,8 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "jeep-03",
@@ -1228,7 +1360,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/jeep-03.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -1245,7 +1377,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Jeep_Wrangler_Overland_CRD_Auto_(DU63_WAE).jpg",
+    "imageCredit": "Photo by Carfanatic2019 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-04",
@@ -1260,7 +1396,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85&variant=4",
+    "image": "assets/images/verified-cars/jeep-04.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -1277,7 +1413,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2012_Jeep_Grand_Cherokee_(WK2_MY12)_Laredo_CRD_4WD_wagon_(2012-10-26)_02.jpg",
+    "imageCredit": "Photo by OSX ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-05",
@@ -1292,7 +1432,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85&variant=5",
+    "image": "assets/images/verified-cars/jeep-05.jpg",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -1309,7 +1449,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Gladiator_(JT)_1X7A0017.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-06",
@@ -1324,7 +1468,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85&variant=6",
+    "image": "assets/images/verified-cars/jeep-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -1341,7 +1485,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Renegade_Shishi_01_2022-03-16.jpg",
+    "imageCredit": "Photo by JamesYoung8167 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-07",
@@ -1356,7 +1504,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85&variant=7",
+    "image": "assets/images/verified-cars/jeep-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -1373,7 +1521,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Avenger_IMG_7669.jpg",
+    "imageCredit": "Photo by Alexander-93 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-08",
@@ -1388,7 +1540,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85&variant=8",
+    "image": "assets/images/verified-cars/jeep-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -1405,7 +1557,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jeep_Commander_XK_01_China_2016-04-08.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-09",
@@ -1420,7 +1576,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -1437,7 +1593,8 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "jeep-10",
@@ -1452,7 +1609,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -1469,7 +1626,8 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "jeep-11",
@@ -1484,7 +1642,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/jeep-11.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -1501,7 +1659,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:26_Jeep_Recon_Moab_4xe.jpg",
+    "imageCredit": "Photo by HJUdall ? CC0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "jeep-12",
@@ -1516,7 +1678,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/verified-cars/jeep-12.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -1533,7 +1695,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Grand_Wagoneer_(United_States)_front_view_(cropped).jpg",
+    "imageCredit": "Photo by AJM STUDIOS ? CC BY-SA 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-01",
@@ -1548,7 +1714,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-01.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -1565,7 +1731,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_CN_Sanming_01_2022-08-13.jpg",
+    "imageCredit": "Photo by JamesYoung8167 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-02",
@@ -1580,7 +1750,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-02.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -1597,7 +1767,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_(46450549705).jpg",
+    "imageCredit": "Photo by Jason Lawrence from New York ? CC BY 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-03",
@@ -1612,7 +1786,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-03.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -1629,7 +1803,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Dzire_VXi_VVT_(rear).JPG",
+    "imageCredit": "Photo by Biswarup Ganguly ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-04",
@@ -1644,7 +1822,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-04.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -1661,7 +1839,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Ciaz_Cancun_Taxi.jpg",
+    "imageCredit": "Photo by Bull-Doser ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-05",
@@ -1676,7 +1858,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-05.jpg",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -1693,7 +1875,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Ertiga_GX_(rear),_West_Surabaya_(cropped).jpg",
+    "imageCredit": "Photo by Alex Neman ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-06",
@@ -1708,7 +1894,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -1725,7 +1911,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_XL6_(side).jpg",
+    "imageCredit": "Photo by Agratsa ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-07",
@@ -1740,7 +1930,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -1757,7 +1947,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_Grand_Vitara.JPG",
+    "imageCredit": "Photo by Bull-Doser ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-08",
@@ -1772,7 +1966,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/suzuki-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -1789,7 +1983,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2015_Suzuki_Jimny_Sierra_(SN413_T6)_hardtop_(17143503227).jpg",
+    "imageCredit": "Photo by TuRbO_J from Adelaide, Australia ? CC BY 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-09",
@@ -1804,7 +2002,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85&variant=9",
+    "image": "assets/images/verified-cars/suzuki-09.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -1821,7 +2019,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Suzuki_FRONX_2WD_(4AA-WDB3S-XBSK-ZN).jpg",
+    "imageCredit": "Photo by Tokumeigakarinoaoshima ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-10",
@@ -1836,7 +2038,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/suzuki-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -1853,7 +2055,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2003_Suzuki_Ignis_(RG413)_GL_5-door_hatchback_(2009-11-16).jpg",
+    "imageCredit": "Photo by OSX ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-11",
@@ -1868,7 +2074,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/suzuki-11.png",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -1885,7 +2091,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Brezza_ZXi%2B_(India)_rear_view_02.png",
+    "imageCredit": "Photo by DriveSpark ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "suzuki-12",
@@ -1900,7 +2110,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -1917,7 +2127,8 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "kia-01",
@@ -1932,7 +2143,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-01.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -1949,7 +2160,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:White_KIA_Seltos_(Side).jpg",
+    "imageCredit": "Photo by Benespit ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-02",
@@ -1964,7 +2179,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-02.png",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -1981,7 +2196,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kia_Sonet_front_view_(India)_01.png",
+    "imageCredit": "Photo by DriveSpark ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-03",
@@ -1996,7 +2215,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-03.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -2013,7 +2232,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kia_Carens_2.0_EX_Kristallsilber_Heck.JPG",
+    "imageCredit": "Photo by Thomas doerfer ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-04",
@@ -2028,7 +2251,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-04.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -2045,7 +2268,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2006-2008_Kia_Grand_Carnival_(VQ)_EX_van_01.jpg",
+    "imageCredit": "Photo by OSX ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-05",
@@ -2060,7 +2287,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-05.jpg",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -2077,7 +2304,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kia_EV6_Auto_Zuerich_2021_IMG_0606.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-06",
@@ -2092,7 +2323,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -2109,7 +2340,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kia_EV9_MV1_Aurora_Black_Pearl_(5).jpg",
+    "imageCredit": "Photo by Damian B Oh ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-07",
@@ -2124,7 +2359,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -2141,7 +2376,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2025_Kia_Syros_1.5_HTX%2B_(O)_(India)_front_view_01.jpg",
+    "imageCredit": "Photo by The Drivers Hub ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-08",
@@ -2156,7 +2395,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/kia-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -2173,7 +2412,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2019_Kia_Niro.jpg",
+    "imageCredit": "Photo by Vauxford ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-09",
@@ -2188,7 +2431,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85&variant=9",
+    "image": "assets/images/verified-cars/kia-09.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -2205,7 +2448,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:20100731_kia_k5_02.jpg",
+    "imageCredit": "Photo by Chu ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-10",
@@ -2220,7 +2467,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/kia-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -2237,7 +2484,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2019_KIA_Stinger_GT-Line_S_ISG_Auto_(HD19_XGG).jpg",
+    "imageCredit": "Photo by Carfanatic2019 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-11",
@@ -2252,7 +2503,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/kia-11.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -2269,7 +2520,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2013_Kia_Sportage_(SL_MY13)_Si_wagon_(2015-06-25).jpg",
+    "imageCredit": "Photo by OSX ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "kia-12",
@@ -2284,7 +2539,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/verified-cars/kia-12.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -2301,7 +2556,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kia_Sorento_R_01_China_2012-05-12.jpg",
+    "imageCredit": "Photo by Navigator84 ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-01",
@@ -2316,7 +2575,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-01.png",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -2333,7 +2592,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_Hector_Diesel_(India)_front_view.png",
+    "imageCredit": "Photo by DriveSpark ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-02",
@@ -2348,7 +2611,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-02.png",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -2365,7 +2628,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_Hector_Plus_(India)_front_view_(1).png",
+    "imageCredit": "Photo by The Drivers Hub ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-03",
@@ -2380,7 +2647,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-03.png",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -2397,7 +2664,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2021_MG_Astor_Sharp_220_Turbo_(India)_front_view.png",
+    "imageCredit": "Photo by DriveSpark ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-04",
@@ -2412,7 +2683,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-04.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -2429,7 +2700,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_ZS_EV_Facelift_1X7A5867.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-05",
@@ -2444,7 +2719,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-05.png",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -2461,7 +2736,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2020_MG_Gloster_2.0_Savvy_(India)_front_view.png",
+    "imageCredit": "Photo by DriveSpark ? CC BY 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-06",
@@ -2476,7 +2755,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -2493,7 +2772,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_Comet_EV_side_view.jpg",
+    "imageCredit": "Photo by Saiphani02 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-07",
@@ -2508,7 +2791,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -2525,7 +2808,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG4_Electric_in_Radolfzell_(2025).jpg",
+    "imageCredit": "Photo by JoachimKohler-HB ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-08",
@@ -2540,7 +2827,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/mg-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -2557,7 +2844,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_Cyberster_photo1.jpg",
+    "imageCredit": "Photo by Douglas Ermendezes ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-09",
@@ -2572,7 +2863,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85&variant=9",
+    "image": "assets/images/verified-cars/mg-09.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -2589,7 +2880,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_GS_in_Thailand_(cropped).jpg",
+    "imageCredit": "Photo by Ilya Plekhanov ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-10",
@@ -2604,7 +2899,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/mg-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -2621,7 +2916,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:MG_RX5_1.5T_DLX_2020_(53077349251).jpg",
+    "imageCredit": "Photo by RL GNZLZ from Chile ? CC BY-SA 2.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-11",
@@ -2636,7 +2935,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/mg-11.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -2653,7 +2952,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2025_MG_Maxus_9_Plus.jpg",
+    "imageCredit": "Photo by Chanokchon ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "mg-12",
@@ -2668,7 +2971,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -2685,7 +2988,8 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "toyota-01",
@@ -2700,7 +3004,7 @@
     "horsepower": 358,
     "mileage": 22,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-01.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -2717,7 +3021,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Glanza_(front).jpg",
+    "imageCredit": "Photo by Agratsa ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-02",
@@ -2732,7 +3040,7 @@
     "horsepower": 276,
     "mileage": 21,
     "topSpeed": 228,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -2749,7 +3057,8 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "toyota-03",
@@ -2764,7 +3073,7 @@
     "horsepower": 294,
     "mileage": 20,
     "topSpeed": 232,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/placeholder.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -2781,7 +3090,8 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageFit": "contain"
   },
   {
     "id": "toyota-04",
@@ -2796,7 +3106,7 @@
     "horsepower": 312,
     "mileage": 19,
     "topSpeed": 236,
-    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-04.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -2813,7 +3123,11 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Zenix_2.0_V_2023_(7).jpg",
+    "imageCredit": "Photo by Captainmorlypogi1959 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-05",
@@ -2828,7 +3142,7 @@
     "horsepower": 330,
     "mileage": 18,
     "topSpeed": 240,
-    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-05.jpg",
     "interior": [
       "Wireless charging",
       "Premium audio",
@@ -2845,7 +3159,11 @@
       "Tyre pressure monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner,_Cape_Town_(P1060077).jpg",
+    "imageCredit": "Photo by Matti Blume ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-06",
@@ -2860,7 +3178,7 @@
     "horsepower": 348,
     "mileage": 180,
     "topSpeed": 244,
-    "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-06.jpg",
     "interior": [
       "Premium audio",
       "Ambient lighting",
@@ -2877,7 +3195,11 @@
       "Multiple airbags"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_4x4_Legender_(LTD)_2-Tone_White_Pearl-Black.jpg",
+    "imageCredit": "Photo by Captainmorlypogi1959 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-07",
@@ -2892,7 +3214,7 @@
     "horsepower": 366,
     "mileage": 16,
     "topSpeed": 248,
-    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-07.jpg",
     "interior": [
       "Ambient lighting",
       "Powered tailgate",
@@ -2909,7 +3231,11 @@
       "ABS with EBD"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2000-2002_Toyota_Camry_(SXV20R)_CSi_sedan_02.jpg",
+    "imageCredit": "Photo by OSX ? Public domain",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-08",
@@ -2924,7 +3250,7 @@
     "horsepower": 384,
     "mileage": 23,
     "topSpeed": 252,
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-08.jpg",
     "interior": [
       "Powered tailgate",
       "Leather upholstery",
@@ -2941,7 +3267,11 @@
       "Blind-spot monitoring"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_Hilux_N140_003.JPG",
+    "imageCredit": "Photo by Tennen-Gas ? CC BY-SA 3.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-09",
@@ -2956,7 +3286,7 @@
     "horsepower": 502,
     "mileage": 22,
     "topSpeed": 296,
-    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85",
+    "image": "assets/images/verified-cars/toyota-09.jpg",
     "interior": [
       "Leather upholstery",
       "Ventilated seats",
@@ -2973,7 +3303,11 @@
       "Lane assist"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Vellfire_HEV_Premium.jpg",
+    "imageCredit": "Photo by Chanokchon ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-10",
@@ -2988,7 +3322,7 @@
     "horsepower": 420,
     "mileage": 21,
     "topSpeed": 260,
-    "image": "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=1400&q=85&variant=10",
+    "image": "assets/images/verified-cars/toyota-10.jpg",
     "interior": [
       "Ventilated seats",
       "Panoramic sunroof",
@@ -3005,7 +3339,11 @@
       "360-degree camera"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg",
+    "imageCredit": "Photo by Christopher Crouzet ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-11",
@@ -3020,7 +3358,7 @@
     "horsepower": 438,
     "mileage": 20,
     "topSpeed": 264,
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1400&q=85&variant=11",
+    "image": "assets/images/verified-cars/toyota-11.jpg",
     "interior": [
       "Panoramic sunroof",
       "Digital cockpit",
@@ -3037,7 +3375,11 @@
       "Electronic stability control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2010_Toyota_Corolla_Altis_2.0_V_ZRE143R_(20190623).jpg",
+    "imageCredit": "Photo by オーバードライブ83 ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   },
   {
     "id": "toyota-12",
@@ -3052,7 +3394,7 @@
     "horsepower": 456,
     "mileage": 19,
     "topSpeed": 268,
-    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1400&q=85&variant=12",
+    "image": "assets/images/verified-cars/toyota-12.jpg",
     "interior": [
       "Digital cockpit",
       "Wireless charging",
@@ -3069,6 +3411,10 @@
       "Adaptive cruise control"
     ],
     "dealerLocation": "Carrio Motors — Premium Experience Centre, Mumbai",
-    "contact": "+91 98765 43210"
+    "contact": "+91 98765 43210",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toyota_bZ4X_Automesse_Ludwigsburg_2022_1X7A5897.jpg",
+    "imageCredit": "Photo by Alexander Migl ? CC BY-SA 4.0",
+    "imageVerified": true,
+    "imageFit": "contain"
   }
 ]
